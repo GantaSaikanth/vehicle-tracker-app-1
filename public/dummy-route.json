@@ -1,0 +1,15 @@
+{
+  "route": [
+    { "latitude": 17.3616, "longitude": 78.4747, "timestamp": "2024-07-20T10:00:00Z" },
+    { "latitude": 17.3662, "longitude": 78.4798, "timestamp": "2024-07-20T10:00:10Z" },
+    { "latitude": 17.3730, "longitude": 78.4841, "timestamp": "2024-07-20T10:00:20Z" },
+    { "latitude": 17.3803, "longitude": 78.4857, "timestamp": "2024-07-20T10:00:30Z" },
+    { "latitude": 17.3850, "longitude": 78.4867, "timestamp": "2024-07-20T10:00:40Z" },
+    { "latitude": 17.3921, "longitude": 78.4878, "timestamp": "2024-07-20T10:00:50Z" },
+    { "latitude": 17.3980, "longitude": 78.4905, "timestamp": "2024-07-20T10:01:00Z" },
+    { "latitude": 17.4048, "longitude": 78.4919, "timestamp": "2024-07-20T10:01:10Z" },
+    { "latitude": 17.4123, "longitude": 78.4848, "timestamp": "2024-07-20T10:01:20Z" },
+    { "latitude": 17.4192, "longitude": 78.4746, "timestamp": "2024-07-20T10:01:30Z" }
+  ]
+}
+
